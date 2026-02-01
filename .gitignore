@@ -1,0 +1,12 @@
+# Pastas de build/execução
+bin/
+lib/
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
